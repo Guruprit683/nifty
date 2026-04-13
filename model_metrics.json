@@ -1,0 +1,7 @@
+{
+    "Decision Tree": 0.5086034413765507,
+    "Random Forest": 0.5058023209283713,
+    "XGBoost": 0.491796718687475,
+    "Ensemble": 0.5066026410564226,
+    "Best Model": "Random Forest"
+}
